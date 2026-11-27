@@ -1,0 +1,9 @@
+out/
+preview.mp4
+__pycache__/
+*.mp4
+*.mkv
+*.mp3
+*.ogg
+*.gif
+frames/
